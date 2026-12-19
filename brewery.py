@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 
 # Configure Gemini
 genai.configure(api_key=GEMINI_API_KEY)
-SELECTED_MODEL = 'gemini-3.5-flash-lite'
+SELECTED_MODEL = 'gemini-3.8-flash'
 
 # In-memory cache for CSV brewery data
 _brewery_csv_cache = {}
@@ -396,6 +396,21 @@ LOCAL_ONLY_BEER_MENUS = {
         {"name": "Hatch — Green Chile Lager", "abv": "4.4%", "ibu": "N/A"},
         {"name": "Zuma — Agave Hard Seltzer", "abv": "5.1%", "ibu": "N/A"},
         {"name": "Mali-Bougie — Hard Cider (Balcom Canyon Cidery collab)", "abv": "6.3%", "ibu": "N/A"},
+    ],
+    "five point brewing": [
+        {"name": "King Kölsch — Kölsch", "abv": "5.0%", "ibu": "N/A"},
+        {"name": "Amber Waves — Amber Ale", "abv": "4.9%", "ibu": "N/A"},
+        {"name": "Citrus Aftermath — Tropical IPA", "abv": "6.6%", "ibu": "N/A"},
+        {"name": "Hazy Daisy — Hazy IPA", "abv": "6.8%", "ibu": "N/A"},
+        {"name": "Bungalow 304 — West Coast IPA", "abv": "7.0%", "ibu": "N/A"},
+        {"name": "Pacific Standard — West Coast IPA", "abv": "7.2%", "ibu": "N/A"},
+        {"name": "John Wit — Belgian Wit", "abv": "5.5%", "ibu": "N/A"},
+        {"name": "Tank Farm — Imperial Stout", "abv": "10.0%", "ibu": "N/A"},
+        {"name": "German Chocolate Cake — Chocolate Stout", "abv": "6.0%", "ibu": "N/A"},
+        {"name": "Mango — Hard Seltzer", "abv": "5%", "ibu": "N/A"},
+        {"name": "Cherry — Hard Seltzer", "abv": "5%", "ibu": "N/A"},
+        {"name": "Capri Sun — Hard Seltzer", "abv": "5%", "ibu": "N/A"},
+        {"name": "Ube — Hard Seltzer", "abv": "5%", "ibu": "N/A"},
     ],
 }
 
